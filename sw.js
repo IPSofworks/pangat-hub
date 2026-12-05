@@ -1,6 +1,6 @@
 /* पंगत हब - Service Worker (IP Softworks)
    ॲप ऑफलाईन चालावे म्हणून. index.html बदलल्यावर खालील VERSION वाढवा. */
-const VERSION = 'pangat-hub-v2.4';
+const VERSION = 'pangat-hub-v2.5';
 const CORE = ['./', './index.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/logo.png', './icons/apple-touch-icon.png'];
 const CDN = [
   'https://cdn.tailwindcss.com',
